@@ -10,7 +10,7 @@ btsCaption: ''
 ---
 
 Welcome to the opening with performance on Friday 4 December.\
-4:00-5:00 PM
+4:00-6:00 PM
 
 *Cassandra’s FlightBox* is a solo exhibition by Joanne Grüne-Yanoff, which includes videos, objects, and a short gestural play, which will be performed throughout the week by Swedish actor Johannes Jonhstrom.
 
