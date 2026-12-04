@@ -1,7 +1,7 @@
 ---
 name: Maria Pita Guerreiro
 status: previous
-period: 27 November – 4 December
+period: 27 November
 order: 5
 imageSide: left
 mainImage: /uploads/MariaP.png
