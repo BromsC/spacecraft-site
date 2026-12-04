@@ -1,6 +1,6 @@
 ---
 name: Joanne Grüne Yanoff
-status: upcoming
+status: current
 period: 4  – 11 December
 order: 6
 imageSide: left
