@@ -1,6 +1,6 @@
 ---
 name: Maria Pita Guerreiro
-status: current
+status: previous
 period: 27 November – 4 December
 order: 5
 imageSide: left
